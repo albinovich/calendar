@@ -1,0 +1,46 @@
+body{
+  margin: 0;
+  padding: 0;
+}
+
+.mcalendar{
+  display: grid;
+  grid-template-areas:
+          'header header header'
+          'sidebar body body';
+  grid-template-columns: 20% 1fr 1fr;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+
+  &__header{
+    grid-area: header;
+    display: flex;
+    justify-content: space-between;
+  }
+
+  &__sidebar{
+    grid-area: sidebar;
+  }
+
+  &__body{
+    grid-area: body;
+  }
+
+  &__date-selector{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    overflow: hidden;
+
+    &__button{
+      border: none;
+      background-color: transparent;
+      cursor: pointer;
+    }
+  }
+
+  &__calendar{
+
+  }
+}
